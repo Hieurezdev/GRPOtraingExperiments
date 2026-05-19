@@ -1,0 +1,57 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+venv/
+
+# Training outputs (can be regenerated)
+output_h100_single/
+output_*/
+logs/
+
+# Cache
+.cache/
+.pytest_cache/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large model files
+models--*/
+*.bin
+*.safetensors
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# ms-swift extras (keep source, remove git history)
+ms-swift/.git/
+ms-swift/.github/
+ms-swift/tests/
+ms-swift/examples/
+
+# Temp files
+*.tmp
+*.temp
+*~
+.env
+
+# Project-specific
+Data/
+=0.5.1
+
+ms-swift/
